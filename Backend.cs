@@ -74,7 +74,7 @@ namespace StumbleLightAuthenticateUser
                     var env = __instance._runtimeConfiguration._environmentRuntimeConfiguration;
                     env._environmentId = "StumbleCorp";
                     env._displayEnvironment = true;
-                    env._backendHost = "https://sgleaguebackend.onrender.com";
+                    env._backendHost = "https://stumblefrance.onrender.com";
                 }
                 catch (Exception) { }
             }
@@ -92,7 +92,7 @@ namespace StumbleLightAuthenticateUser
         }
 
         public static int userId;
-        public static string BackendUrl = "https://sgleaguebackend.onrender.com";
+        public static string BackendUrl = "https://stumblefrance.onrender.com";
         public static string hash = "VinAW5ATPxIZS3fe9OEqirN35SyOil4zMTgiHFAOfKkkamiTV0EqKjXibc9ZydTHAsSVBMWww71bnGieEDfB1jBT3xf9JnWZAr9W5cvDj2IUtBk0yOUEh0nMGsLiF8G7";
         public static string deviceId = SystemInfo.deviceUniqueIdentifier;
         public static string country = new RegionInfo(CultureInfo.CurrentCulture.Name).TwoLetterISORegionName;
@@ -101,4 +101,5 @@ namespace StumbleLightAuthenticateUser
         public static float lastAuthTime = 0f;
         public static string CurrentMap = "";
     }
+
 }
